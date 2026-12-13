@@ -74,7 +74,7 @@ export const ActiveLinkGroup = ({ }: {}) => {
     const [isOpen, setIsOpen] = useState(false);
 
     // Custom react hook for getting the x and y position of a mouse on an element which is refferenced by ref={ref}
-    const { ref, x, y } = useMouse();
+    const { ref, x, y } = useMouse<HTMLButtonElement>();
 
     return (
         <>
@@ -137,7 +137,7 @@ export const ActiveLinkGroup = ({ }: {}) => {
                                         sideOffset={-y + 10}
                                         className="md:hidden flex"
                                     >
-                                        <span>In process.</span>
+                                        <span>Not published.</span>
                                     </TooltipContent>
                                     {/* On a desktop */}
                                     <TooltipContent
@@ -145,7 +145,7 @@ export const ActiveLinkGroup = ({ }: {}) => {
                                         sideOffset={-y + 10}
                                         className="hidden md:flex"
                                     >
-                                        <span>In process.</span>
+                                        <span>Not published.</span>
                                     </TooltipContent>
                                 </Tooltip>
                             </TooltipProvider>

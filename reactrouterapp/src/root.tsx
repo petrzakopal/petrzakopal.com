@@ -14,6 +14,7 @@ import { Navbar } from "@/components/layout/navigation/navbar";
 import { ThemeProvider } from "@/components/ui/themeProvider";
 import TweemojiHandler from "@/components/scripts/tweemojihandler";
 import { Footer } from "@/components/layout/footer/footer";
+import { CommandMenu } from "@/components/utils/commandMenu";
 
 export const links: Route.LinksFunction = () => [
     { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -86,6 +87,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                             </div>
                             <SpaceY mt={"lg:mt-24 mt-14"} />
                             <Footer />
+                            <CommandMenu />
                         </ThemeProvider>
                     </div>
                 </main>
