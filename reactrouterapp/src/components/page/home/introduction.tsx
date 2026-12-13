@@ -9,7 +9,7 @@ export const Introduction = () => {
                 <p>
                     I am an electrical engineer, researcher, and PhD candidate
                 </p>
-                <p className="relative space-y-3 text-base">
+                <p className="relative text-base">
                     at the
                     <Link
                         to="https://motor.fel.cvut.cz/"
